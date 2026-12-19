@@ -1,10 +1,10 @@
 # Hi, I'm Ján Kseňak
 
-**Industrial Test Automation & DevOps** — test automation, CI/CD and verification & validation for industrial automation, PLC and embedded systems.
+**Industrial Test Automation & DevOps** - test automation, CI/CD and verification & validation for industrial automation, PLC and embedded systems.
 
 ### What I work on
-- **PLC & Protocols** — industrial protocol troubleshooting (Modbus, PROFINET, OPC UA, MQTT, ISO-on-TCP), legacy PLC code documentation & audit
-- **Test Automation & CI/CD** — pipelines for PLC and embedded projects, hardware test automation, V&V support
+- **PLC & Protocols** - industrial protocol troubleshooting (Modbus, PROFINET, OPC UA, MQTT, ISO-on-TCP), legacy PLC code documentation & audit
+- **Test Automation & CI/CD** - pipelines for PLC and embedded projects, hardware test automation, V&V support
 
 ### Tech stack
 | Area | Technologies |

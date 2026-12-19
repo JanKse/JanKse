@@ -6,8 +6,15 @@
 - **PLC & Protocols** — industrial protocol troubleshooting (Modbus, PROFINET, OPC UA, MQTT, ISO-on-TCP), legacy PLC code documentation & audit
 - **Test Automation & CI/CD** — pipelines for PLC and embedded projects, hardware test automation, V&V support
 
-### Tools
-Python · Docker · GitHub Actions · GitLab CI · CODESYS · Siemens SIMATIC · B&R Automation Studio · IEC 61131-3
+### Tech stack
+| Area | Technologies |
+|---|---|
+| **PLC & automation** | IEC 61131-3 (Structured Text) · CODESYS · Siemens SIMATIC · B&R Automation Studio · ABB AC500 · ABB System 800xA · HMI / SCADA |
+| **Industrial protocols** | PROFINET · Modbus TCP · OPC UA · MQTT · ISO-on-TCP (S7) · IEC 61850 |
+| **Test automation & V&V** | Python · hardware test automation · test architecture & traceability |
+| **CI/CD & DevOps** | GitHub Actions · GitLab CI · Docker · Linux · Proxmox |
+| **Data & IoT** | InfluxDB · Grafana · Node-RED · Home Assistant · Zigbee2MQTT |
+| **Web** | Astro · Tailwind CSS · Netlify |
 
 ### Selected projects
 - [homiq.infrastructure](https://github.com/JanKse/homiq.infrastructure) — home IoT lab as code: Proxmox, VLAN segmentation, MQTT, Zigbee, Grafana

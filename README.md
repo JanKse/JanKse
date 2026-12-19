@@ -17,8 +17,8 @@
 | **Web** | Astro · Tailwind CSS · Netlify |
 
 ### Selected projects
+- [powerfactory-plc-cosimulation](https://github.com/JanKse/powerfactory-plc-cosimulation) — hardware-in-the-loop co-simulation: DIgSILENT PowerFactory grid model + real ABB AC500 PLC over OPC UA, orchestrated by Mosaik
+- [iot_platform](https://github.com/JanKse/iot_platform) — IoT platform with Modbus and MQTT integration, FastAPI backend and React frontend
 - [homiq.infrastructure](https://github.com/JanKse/homiq.infrastructure) — home IoT lab as code: Proxmox, VLAN segmentation, MQTT, Zigbee, Grafana
-- [SiemensBRCommunication](https://github.com/JanKse/SiemensBRCommunication) — ISO-on-TCP (S7) communication between B&R and Siemens PLCs
-- [VyfukStroj](https://github.com/JanKse/VyfukStroj) — vacuum forming machine control in Structured Text with mapp Recipe and HMI
 
 🌐 [janksenak.dev](https://janksenak.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/j%C3%A1n-kse%C5%88ak-a653181a1) · Czechia, remote (CET)
